@@ -1,0 +1,55 @@
+# Alacritty Configuration File
+
+# General settings
+[general]
+live_config_reload = true
+
+[terminal.shell]
+program = "/usr/bin/fish"
+args = ["-l"]
+
+# Cursor settings
+[cursor]
+# Enable smooth cursor motion
+smooth_motion = true
+
+# Animation speed (0.0 = slow, 1.0 = instant)
+smooth_motion_factor = 1
+
+# Spring effect (0.0 = no bounce, 1.0 = maximum bounce)
+smooth_motion_spring = 0.3
+
+# Stretch limits
+smooth_motion_max_stretch_x = 2.0
+smooth_motion_max_stretch_y = 2.0
+
+# Use underline instead of block - this is more stable than "beam"
+#block_replace_shape = "beam"
+
+# Window settings
+[window]
+opacity = 1.0
+padding = { x = 10, y = 10 }
+dimensions = { columns = 100, lines = 30 }
+
+# Font settings
+[font]
+size = 11
+
+[font.normal]
+family = "JetBrains Mono"
+style = "Regular"
+
+[font.bold]
+family = "JetBrains Mono"
+style = "Bold"
+
+[font.italic]
+family = "JetBrains Mono"
+style = "Italic"
+
+# Colors (dark theme)
+[colors]
+primary = { background = "#1e1e2e", foreground = "#cdd6f4" }
+normal = { black = "#45475a", red = "#f38ba8", green = "#a6e3a1", yellow = "#f9e2af", blue = "#89b4fa", magenta = "#cba6f7", cyan = "#94e2d5", white = "#bac2de" }
+bright = { black = "#585b70", red = "#f38ba8", green = "#a6e3a1", yellow = "#f9e2af", blue = "#89b4fa", magenta = "#cba6f7", cyan = "#94e2d5", white = "#a6adc8" }

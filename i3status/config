@@ -1,0 +1,23 @@
+general {
+        colors = true
+        interval = 5
+        output_format = "i3bar"
+}
+
+order += "battery all"
+order += "memory"
+order += "time"
+
+battery all {
+        format = "%percentage %remaining"
+}
+
+memory {
+        format = "%used / %available"
+}
+
+time {
+        format = "%Y-%m-%d %H:%M"
+        align = "center"
+        min_width = 50
+}
