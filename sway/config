@@ -115,7 +115,7 @@ bar {
   swaybar_command swaybar
   position top
   workspace_min_width 25
-  font JetBrains Mono Nerd Font Regular 9
+  font JetBrainsMono Nerd Font Regular 9
   tray_padding 4
   status_command i3status do sleep 1 done # while date +'%Y-%m-%d %X'; do sleep 1; done
   colors {

@@ -4,24 +4,24 @@
 [general]
 live_config_reload = true
 
-[terminal.shell]
-program = "/usr/bin/fish"
-args = ["-l"]
-
-# Cursor settings
-[cursor]
-# Enable smooth cursor motion
-smooth_motion = true
-
-# Animation speed (0.0 = slow, 1.0 = instant)
-smooth_motion_factor = 1
-
-# Spring effect (0.0 = no bounce, 1.0 = maximum bounce)
-smooth_motion_spring = 0.3
-
-# Stretch limits
-smooth_motion_max_stretch_x = 2.0
-smooth_motion_max_stretch_y = 2.0
+#[terminal.shell]
+#program = "/usr/bin/fish"
+#args = ["-l"]
+#
+## Cursor settings
+#[cursor]
+## Enable smooth cursor motion
+#smooth_motion = true
+#
+## Animation speed (0.0 = slow, 1.0 = instant)
+#smooth_motion_factor = 1
+#
+## Spring effect (0.0 = no bounce, 1.0 = maximum bounce)
+#smooth_motion_spring = 0.3
+#
+## Stretch limits
+#smooth_motion_max_stretch_x = 2.0
+#smooth_motion_max_stretch_y = 2.0
 
 # Use underline instead of block - this is more stable than "beam"
 #block_replace_shape = "beam"
@@ -37,15 +37,15 @@ dimensions = { columns = 100, lines = 30 }
 size = 11
 
 [font.normal]
-family = "JetBrains Mono"
+family = "JetBrainsMono Nerd Font"
 style = "Regular"
 
 [font.bold]
-family = "JetBrains Mono"
+family = "JetBrainsMono Nerd Font"
 style = "Bold"
 
 [font.italic]
-family = "JetBrains Mono"
+family = "JetBrainsMono Nerd Font"
 style = "Italic"
 
 # Colors (dark theme)
