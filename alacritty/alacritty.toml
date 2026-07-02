@@ -28,7 +28,7 @@ live_config_reload = true
 
 # Window settings
 [window]
-opacity = 1.0
+opacity = 1
 padding = { x = 10, y = 10 }
 dimensions = { columns = 100, lines = 30 }
 

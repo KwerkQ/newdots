@@ -17,10 +17,10 @@ set $right l
 set $term alacritty
 # Your preferred application launcher
 #set $menu wmenu-run
-set $menu alacritty --title "fsel" -e fsel -d
+set $menu alacritty --class "fsel" -e fsel -d -r
 #set $menu alacritty --title "otter-launcher" -e otter-launcher
 
-for_window [title="fsel"] floating enable, resize set 600 500, opacity 0.9
+for_window [app_id="fsel"] floating enable, resize set 600 500, opacity 0.9
 for_window [title="otter-launcher"] floating enable, opacity 0.9
 #for_window [app_id="helium"] opacity 0.9
 
@@ -30,6 +30,7 @@ for_window [title="otter-launcher"] floating enable, opacity 0.9
 #output * bg ~/Pictures/Wallpapers/walls-catppuccin-mocha/* fill
 output * bg $(find ~/Pictures/Wallpapers/walls-catppuccin-mocha -type f | shuf -n1) fill
 output eDP-1 resolution 2560x1600@120Hz position 0,0 scale 2
+
 
 ### Idle configuration
 #
@@ -264,11 +265,11 @@ bar {
     # You can send windows there and get them back later.
 
     # Move the currently focused window to the scratchpad
-    bindsym $mod+Shift+minus move scratchpad
+    bindsym $mod+Shift+n move scratchpad
 
     # Show the next scratchpad window or hide the focused scratchpad window.
     # If there are multiple scratchpad windows, this command cycles through them.
-    bindsym $mod+minus scratchpad show
+    bindsym $mod+n scratchpad show
 #
 # Resizing containers:
 #
